@@ -1,0 +1,190 @@
+Observation,Date,Time Opened,Time Closed,Object,Location,Reason
+1,17/10/2026,11:25,18:02,Laptop,Bedroom - Desk,Catching up on Creative Coding exercises.
+2,17/10/2026,12:00,12:00,AirPods Case,Bedroom - Desk,Listening to music.
+3,17/10/2026,14:24,14:26,Door,Bathroom,Toilet.
+4,17/10/2026,14:25,14:26,Sink Tap,Bathroom,Washing hands.
+5,17/10/2026,16:14,18:02,Notebook,Bedroom - Desk,Finishing off Maths tutorial exercises.
+6,17/10/2026,18:03,18:03,AirPods Case,Bedroom - Desk,Taking off AirPods.
+7,17/10/2026,18:08,18:10,Door,Bathroom,Toilet.
+8,17/10/2026,18:09,18:10,Sink Tap,Bathroom,Washing hands.
+9,17/10/2026,19:00,19:00,Door,Hallway,Going to the kitchen.
+10,17/10/2026,19:01,19:01,Door,Kitchen,Making dinner.
+11,17/10/2026,19:02,19:03,Fridge,Kitchen,Taking out ingredients.
+12,17/10/2026,19:05,19:07,Microwave,Kitchen,Heating food.
+13,17/10/2026,19:08,19:08,Sauce,Kitchen,Adding sauce to food.
+14,17/10/2026,19:40,19:42,Sink Tap,Kitchen,Washing dishes.
+15,17/10/2026,19:43,19:43,Door,Hallway,Going to my room.
+16,17/10/2026,19:44,19:44,Door,Bedroom,Going to my room.
+17,17/10/2026,20:00,20:00,Door,Bathroom,Going to shower.
+18,17/10/2026,20:05,20:30,Shower Door,Bathroom,Taking a shower.
+19,17/10/2026,20:35,20:38,Cream,Bathroom,Putting on cream.
+20,18/10/2026,09:10,09:10,Door,Bathroom,Getting ready.
+21,18/10/2026,09:12,09:20,Sink Tap,Bathroom,"Washing hands, face and brushing teeth."
+22,18/10/2026,09:13,09:13,Toothpaste,Bathroom,Brushing teeth.
+23,18/10/2026,09:18,09:18,Cream,Bathroom,Putting on cream.
+24,18/10/2026,09:50,09:52,Water Compartment of an Iron,Bedroom - Desk,Ironing some clothes.
+25,18/10/2026,10:20,10:20,Door,Hallway,Going to the kitchen.
+26,18/10/2026,10:21,10:21,Door,Kitchen,Making breakfast.
+27,18/10/2026,10:22,10:23,Fridge,Kitchen,Getting ingredients.
+28,18/10/2026,10:25,10:25,Cupboard,Kitchen,Getting pan and spices.
+29,18/10/2026,10:30,10:30,Egg Carton,Kitchen,Cooking eggs.
+30,18/10/2026,10:33,10:33,Spice,Kitchen,Seasoning eggs.
+31,18/10/2026,10:48,10:48,Sink Tap,Kitchen,Washing dishes.
+32,19/10/2026,08:53,08:53,Door,College Building Main Entrance,Going to Maths lecture.
+33,19/10/2026,08:55,08:55,Door,Great Hall,Maths lecture.
+34,19/10/2026,08:56,09:50,Chair,Great Hall,Sitting down.
+35,19/10/2026,08:56,09:50,Table,Great Hall,To place laptop down.
+36,19/10/2026,08:57,09:50,Bag,Great Hall,Getting laptop out.
+37,19/10/2026,08:57,09:50,Laptop Case,Great Hall,Getting laptop out.
+38,19/10/2026,08:58,09:50,Laptop,Great Hall,Making notes.
+39,19/10/2026,11:34,11:55,Matcha Cup Lid,Union Cafe,Drinking matcha.
+40,19/10/2026,12:00,13:21,Bag,Union Cafe,Getting laptop out.
+41,19/10/2026,12:01,13:21,Laptop Case,Union Cafe,Getting laptop out.
+42,19/10/2026,12:01,13:20,Laptop,Union Cafe,Going over Maths.
+43,19/10/2026,13:55,13:55,Door,C313,Going to Maths tutorial.
+44,19/10/2026,13:56,14:49,Bag,C313,Getting laptop out.
+45,19/10/2026,13:56,14:49,Laptop Case,C313,Getting laptop out.
+46,19/10/2026,13:57,14:48,Laptop,C313,Looking at tutorial exercises.
+47,19/10/2026,13:57,14:48,Notebook,C313,Doing tutorial exercises.
+48,19/10/2026,14:50,14:50,Door,Tait Building,Going to Creative Coding lecture.
+49,19/10/2026,14:57,14:57,Door,Great Hall,Going to Creative Coding lecture.
+50,19/10/2026,14:58,15:53,Chair,Great Hall,Sitting down.
+51,19/10/2026,14:58,15:52,Table,Great Hall,To place laptop down.
+52,19/10/2026,14:59,15:51,Bag,Great Hall,Getting laptop out.
+53,19/10/2026,14:59,15:51,Laptop Case,Great Hall,Getting laptop out.
+54,19/10/2026,15:00,15:51,Laptop,Great Hall,Looking at lecture notes.
+55,19/10/2026,16:31,16:31,Door,Flat,Going to bedroom.
+56,19/10/2026,16:31,16:31,Door,Bedroom,Going into bedroom.
+57,19/10/2026,16:32,16:32,Door,Bathroom,Toilet.
+58,19/10/2026,16:34,16:34,Sink Tap,Bathroom,Washing hands.
+59,19/10/2026,16:40,16:40,Door,Hallway,Going to kitchen.
+60,19/10/2026,16:41,16:41,Door,Kitchen,Making dinner.
+61,19/10/2026,16:42,16:42,Fridge,Kitchen,Getting eggs.
+62,19/10/2026,16:42,16:42,Cupboard,Kitchen,"Getting bowl, spoon, pan and ramen."
+63,19/10/2026,16:43,16:43,Sink Tap,Kitchen,Getting water for the kettle.
+64,19/10/2026,16:50,16:50,Sink Tap,Kictchen,Washing pan.
+65,19/10/2026,16:51,16:51,Cupboard,Kitchen,Putting away pan.
+66,19/10/2026,16:52,16:52,Door,Hallway,Going to eat in room.
+67,19/10/2026,16:53,16:53,Door,Bedroom,Eating at desk.
+68,20/10/2026,08:45,08:45,Door,College Building Main Entrance,Going to Databases lecture.
+69,20/10/2026,08:50,08:50,Door,Great Hall ,Going to Databases lecture.
+70,20/10/2026,08:51,10:49,Chair,Great Hall,Siting down.
+71,20/10/2026,08:52,10:49,Table,Great Hall,To place laptop down.
+72,20/10/2026,08:53,10:48,Bag,Great Hall,Getting laptop out.
+73,20/10/2026,08:53,10:48,Laptop Case,Great Hall,Getting laptop out.
+74,20/10/2026,08:53,10:48,Laptop,Great Hall,Making notes.
+75,20/10/2026,12:57,12:57,Door,Drysdale Building,Going to Databases tutorial.
+76,20/10/2026,12:58,12:58,Door,ELG02,Going to Databases tutorial.
+77,20/10/2026,12:58,13:48,Chair,ELG02,Sitting down.
+78,20/10/2026,12:58,13:48,Bag,ELG02,Getting laptop out.
+79,20/10/2026,12:58,13:47,Laptop Case,ELG02,Getting laptop out.
+80,20/10/2026,12:58,13:47,Laptop,ELG02,Doing tutorial exercises.
+81,20/10/2026,13:49,13:49,Door,Drysdale Building,Going home.
+82,20/10/2026,14:46,14:46,Fridge,Tesco,Buying food.
+83,20/10/2026,14:52,14:52,Door,Flat,Going home.
+84,20/10/2026,15:00,15:00,Door,Kitchen,Putting away shopping and making dinner.
+85,20/10/2026,15:02,15:03,Door,Kitchen,Putting away and taking out ingredients for dinner.
+86,20/10/2026,15:04,15:04,Cupboard,Kitchen,Putting away ingredients and taking out dishes and pan.
+87,20/10/2026,15:05,15:05,Sink Tap,Kitchen,Getting water for the kettle.
+88,20/10/2026,15:30,15:33,Sink Tap,Kitchen,Washing dishes and pan.
+89,20/10/2026,15:33,15:33,Cupboard,Kitchen,Putting everything away.
+90,20/10/2026,15:34,15:34,Door,Hallway,Going to bedroom.
+91,20/10/2026,15:35,15:35,Door,Bedroom,Going to do some work.
+92,23/10/2026,12:04,12:04,Door - Spiral Stairs,College Building Main Entrance,Going to tutorial.
+93,23/10/2026,12:05,12:05,Door,A220,Going to tutorial.
+94,23/10/2026,12:06,12:49,Bag,A220,Getting laptop out.
+95,23/10/2026,12:06,12:49,Laptop Case,A220,Getting laptop out.
+96,23/10/2026,12:06,12:49,Laptop,A220,Doing tutorial exercises.
+97,23/10/2026,13:48,13:51,Umbrella,University Building / Rhind Building,Raining / Going to tutorial.
+98,23/10/2026,13:52,13:52,Door,DLG08,Going to tutorial.
+99,23/10/2026,13:53,14:46,Bag,DLG08,Getting laptop out.
+100,23/10/2026,13:53,14:46,Laptop Case,DLG08,Getting laptop out.
+101,23/10/2026,13:54,14:46,Laptop,DLG08,Doing tutorial exercises.
+102,23/10/2026,14:47,14:47,Door,Rhind Building,Going home.
+103,23/10/2026,14:48,15:08,Umbrella,Rhind Building / Farringdon Station,Raining / Going home.
+104,23/10/2026,15:18,15:18,Door,Flat,Going to my room.
+105,23/10/2026,15:19,15:19,Door,Bedroom,Going to my room.
+106,23/10/2026,16:00,16:00,Wardrobe,Bedroom,Putting away clothes.
+107,23/10/2026,17:00,17:00,Door,Hallway,Going to eat dinner.
+108,23/10/2026,17:01,17:01,Door,Kitchen,Going to eat dinner.
+109,23/10/2026,17:01,17:01,Fridge,Kitchen,Taking out leftovers and juice.
+110,23/10/2026,17:02,17:02,Microwave,Kitchen,Heating up leftovers.
+111,23/10/2026,17:04,17:04,Microwave,Kitchen,Taking them out.
+112,23/10/2026,17:05,17:05,Cupboard,Kitchen,Taking out utensils.
+113,23/10/2026,17:06,17:06,Door,Hallway,Going to eat in room.
+114,23/10/2026,17:07,17:07,Door,Bedroom,Eating at desk.
+115,23/10/2026,20:00,20:00,Door,Hallway,Going to wash dishes.
+116,23/10/2026,20:01,20:01,Door,Kitchen,Going to wash dishes.
+117,23/10/2026,20:02,20:04,Sink Tap,Kitchen,Washing dishes.
+118,23/10/2026,20:04,20:04,Door,Hallway,Going back to room.
+119,23/10/2026,20:05,20:05,Door,Bedroom,Going back to room.
+120,26/10/2026,08:54,08:54,Door,College Building Main Entrance,Going to Maths Lecture.
+121,26/10/2026,08:55,10:53,Chair,Great Hall,Sitting down.
+122,26/10/2026,08:56,10:53,Table,Great Hall,To place laptop down.
+123,26/10/2026,08:57,10:52,Bag,Great Hall,Getting laptop out.
+124,26/10/2026,08:57,10:52,Laptop Case,Great Hall,Getting laptop out.
+125,26/10/2026,08:57,10:52,Laptop,Great Hall,Making notes.
+126,26/10/2026,13:15,13:17,Coat Pocket,Canteen,Getting out phone to pay for lunch.
+127,26/10/2026,13:55,13:55,Door,C313,Going to Maths tutorial.
+128,26/10/2026,13:56,14:50,Bag,C313,Getting laptop out.
+129,26/10/2026,13:56,14:50,Laptop Case,C313,Getting laptop out.
+130,26/10/2026,13:56,14:50,Laptop,C313,Doing tutorial exercises.
+131,26/10/2026,13:56,14:50,Notebook,C313,Doing tutorial exercises.
+132,26/10/2026,15:00,15:00,Door,Great Hall,Going to Creative Coding lecture.
+133,26/10/2026,15:01,15:46,Chair,Great Hall,Sitting down.
+134,26/10/2026,15:01,15:46,Table,Great Hall,To place laptop down.
+135,26/10/2026,15:01,15:45,Bag,Great Hall,Getting laptop out.
+136,26/10/2026,15:02,15:45,Laptop Case,Great Hall,Getting laptop out.
+137,26/10/2026,15:02,15:45,Laptop,Great Hall,Looking at lecture notes.
+138,26/10/2026,16:30,16:30,Door,Flat,Going home.
+139,26/10/2026,16:31,16:31,Door,Bedroom,Going to my room.
+140,26/10/2026,16:50,16:50,Door,Hallway,Going to do my washing.
+141,26/10/2026,16:51,16:51,Door,Lift Area,Going to the ground floor to do my washing.
+142,26/10/2026,17:00,17:00,Door,Laundry Room,Doing my washing.
+143,26/10/2026,17:03,17:03,Washing Machine,Laundry Room,Putting in the first load.
+144,26/10/2026,17:05,17:05,Washing Machine,Laundry Room,Putting in the second load.
+145,26/10/2026,17:10,17:10,Notebook,Laundry Room,Continuing Maths tutorial exercises whilst waiting.
+146,26/10/2026,17:55,17:55,Washing Machine,Laundry Room,Taking out washing.
+147,26/10/2026,17:57,17:57,Washing Machine,Laundry Room,Taking out washing.
+148,26/10/2026,18:05,18:05,Door,Flat,Going to my room to hang the washing.
+149,26/10/2026,18:06,18:06,Door,Bedroom,Going to hang the washing.
+150,26/10/2026,18:55,18:55,Door,Hallway,Going to Tescos.
+151,26/10/2026,18:56,18:56,Door,Lift Area,Going to Tescos.
+152,26/10/2026,19:10,19:12,Fridge,Tesco,Buying food.
+153,26/10/2026,19:45,19:45,Door,Flat,Going home.
+154,26/10/2026,19:46,19:46,Door,Kitchen,Putting away shopping and making dinner.
+155,26/10/2026,19:47,19:47,Fridge,Kitchen,Putting away shopping and making dinner.
+156,26/10/2026,19:49,19:49,Cupboard,Kitchen,Putting away shopping and making dinner.
+157,26/10/2026,19:54,19:54,Sink Tap,Kitchen,"Getting water for the pot, making ramen."
+158,26/10/2026,19:59,19:59,Egg Carton,Kitchen,Making dinner.
+159,26/10/2026,20:25,20:27,Sink Tap,Kitchen,Washing dishes.
+160,26/10/2026,20:27,20:27,Door,Hallway,Going to my room.
+161,26/10/2026,20:28,20:28,Door,Bedroom,Going to my room.
+162,27/10/2026,09:00,09:00,Door,College Building Main Entrance,Going to Databases lecture.
+163,27/10/2026,09:02,09:02,Door,Great Hall,Going to Databases lecture.
+164,27/10/2026,09:03,10:48,Chair,Great Hall,Sitting down.
+165,27/10/2026,09:03,10:48,Table,Great Hall,To place laptop down.
+166,27/10/2026,09:04,10:46,Bag,Great Hall,Getting laptop out.
+167,27/10/2026,09:04,10:46,Laptop Case,Great Hall,Getting laptop out.
+168,27/10/2026,09:04,10:46,Laptop,Great Hall,Making notes.
+169,27/10/2026,11:10,11:10,Door,Library,Going to do some work.
+170,27/10/2026,11:15,11:15,Door,Library 6th Floor,Going to do some work.
+171,27/10/2026,11:18,12:45,Bag,Library 6th Floor,Getting laptop out.
+172,27/10/2026,11:18,12:45,Laptop Case,Library 6th Floor,Getting laptop out.
+173,27/10/2026,11:18,12:45,Laptop,Library 6th Floor,Doing work.
+174,27/10/2026,12:47,12:47,Door,Library,Going to Databases tutorial.
+175,27/10/2026,12:55,12:55,Door,ELG02,Going to Databases tutorial.
+176,27/10/2026,12:55,13:50,Bag,ELG02,Getting laptop out.
+177,27/10/2026,12:56,13:50,Laptop Case,ELG02,Getting laptop out.
+178,27/10/2026,12:56,13:50,Laptop,ELG02,Doing tutorial exercises.
+179,27/10/2026,14:20,14:20,Door,Flat,Going home.
+180,27/10/2026,14:21,14:21,Door,Bedroom,Going home.
+181,27/10/2026,18:30,18:30,Door,Hallway,Going to make dinner.
+182,27/10/2026,18:31,18:31,Door,Kitchen,Going to make dinner.
+183,27/10/2026,18:32,18:32,Fridge,Kitchen,Getting the ingredients.
+184,27/10/2026,18:34,18:34,Cupboard,Kitchen,Getting the ingredients and equipment.
+185,27/10/2026,19:10,19:10,Sink Tap,Kitchen,Washing up.
+186,27/10/2026,19:15,19:18,Cupboard,Kitchen,Putting everything away.
+187,27/10/2026,19:18,19:21,Fridge,Kitchen,Putting everything away.
+189,27/10/2026,19:21,19:21,Door,Hallway,Going back to room.
+189,27/10/2026,19:22,19:22,Door,Bedroom,Going back to room.
