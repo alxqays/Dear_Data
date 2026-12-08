@@ -42,7 +42,8 @@ void draw() {
   background(255);
 
   if (selectedDate.equals("")) {
-    
+
+    stroke(0);
     fill(0);
     textSize(15);
 
@@ -50,57 +51,110 @@ void draw() {
     float angleGap = TWO_PI / dates.size();
 
     for (int i = 0; i < dates.size(); i++) {
+
       float x = width/2 + 200 * sin(angle);
       float y = height/2 - 200 * cos(angle);
+
       line(width/2, height/2, x, y);
-      text(dates.get(i), x + 10, y);
+
+      //Date aligning - AI tools help.
+      float labelX = x + 15 * sin(angle);
+      float labelY = y - 15 * cos(angle);
+
+      if (x > width/2 + 20) {
+        textAlign(LEFT);
+      } else if (x < width/2 - 20) {
+        textAlign(RIGHT);
+      } else {
+        textAlign(CENTER);
+      }
+
+      text(dates.get(i), labelX, labelY);
+      //
+
       angle = angle + angleGap;
     }
 
     fill(255);
     ellipse(width/2, height/2, 30, 30);
-    
   } else {
-    
+
     fill(0);
     textSize(30);
+    textAlign(CENTER);
     text(selectedDate, width/2, 100);
+
     textSize(20);
     text("Interactions: " + dailyInteractions.size(), width/2, 150);
-    
+
+    float angle = 0;
+    float angleGap = TWO_PI / dates.size();
+
+    for (int i = 0; i < dates.indexOf(selectedDate); i++) {
+
+      angle = angle + angleGap;
+    }
+
+    stroke(0);
+    float x = width/2 + 300 * sin(angle);
+    float y = height/2 + 50 - 300 * cos(angle);
+
+    line(width/2, height/2, x, y);
+
+    for (int i = 0; i < dailyInteractions.size(); i++) {
+
+      Interaction interaction = dailyInteractions.get(i);
+
+      fill(0);
+      noStroke();
+      ellipse(interaction.objectX, interaction.objectY, 12, 12);
+    }
   }
 }
 
 void mousePressed() {
-  float angle = 0;
-  float angleGap = TWO_PI / dates.size();
-  
+
   if (!selectedDate.equals("")) {
     selectedDate = "";
     return;
   }
+
+  float angle = 0;
+  float angleGap = TWO_PI / dates.size();
 
   for (int i = 0; i < dates.size(); i++) {
     float x = width/2 + 200 * sin(angle);
     float y = height/2 - 200 * cos(angle);
 
     if (dist(mouseX, mouseY, x, y) < 35) {
-      
+
       selectedDate = dates.get(i);
       dailyInteractions.clear();
-      
-      for (int j = 0; j < interactions.size(); j++){
+
+      for (int j = 0; j < interactions.size(); j++) {
         Interaction interaction = interactions.get(j);
-        
+
         if (interaction.date.equals(selectedDate)) {
           dailyInteractions.add(interaction);
         }
       }
-      
+
+      for (int j = 0; j < dailyInteractions.size(); j++) {
+
+        Interaction interaction = dailyInteractions.get(j);
+
+        float objectAngle = random(TWO_PI);
+        float distance = random(40, 220);
+
+        interaction.objectX = width/2 + 300 * sin(angle) + distance * cos(objectAngle);
+        interaction.objectY = height/2 - 300 * cos(angle) + distance * sin(objectAngle);
+      }
+
       //Testing
       println(selectedDate);
       println(dailyInteractions.size());
     }
+
     angle = angle + angleGap;
   }
 }

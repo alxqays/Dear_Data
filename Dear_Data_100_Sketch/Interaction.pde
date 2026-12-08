@@ -6,6 +6,9 @@ class Interaction {
   String location;
   String reason;
   int duration;
+  
+  float objectX;
+  float objectY;
 
   //Constructor Method
   Interaction(String inputDate, String inputObjectType, String inputTimeOpened, String inputTimeClosed, String inputLocation, String inputReason) {
