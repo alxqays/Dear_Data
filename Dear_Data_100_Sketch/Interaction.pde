@@ -10,7 +10,7 @@ class Interaction {
   float objectX;
   float objectY;
 
-  //Constructor method
+  // Constructor, used to initialise each interaction with its data
   Interaction(String inputDate, String inputObjectType, String inputTimeOpened, String inputTimeClosed, String inputLocation, String inputReason) {
     date = inputDate;
     objectType = inputObjectType;
@@ -25,7 +25,7 @@ class Interaction {
     duration = closed - opened;
   }
 
-  //Method made using the help of AI tools.
+  // Method made using the help of AI tools, converts the opening and closing times of an object into minutes so that a duration can be calculated.
   int convertTime(String time) {
     String[] parts = time.split(":");
 
@@ -39,72 +39,95 @@ class Interaction {
     if (objectType.equals("Laptop")) {
 
       displayLaptop();
+      
     } else if (objectType.equals("AirPods Case")) {
 
       displayAirPods();
+      
     } else if (objectType.equals("Door")) {
 
       displayDoor();
+      
     } else if (objectType.equals("Sink Tap")) {
 
       displaySinkTap();
+      
     } else if (objectType.equals("Notebook")) {
 
       displayNotebook();
+      
     } else if (objectType.equals("Fridge")) {
 
       displayFridge();
+      
     } else if (objectType.equals("Microwave")) {
 
       displayMicrowave();
+      
     } else if (objectType.equals("Sauce")) {
 
       displaySauce();
+      
     } else if (objectType.equals("Shower Door")) {
 
       displayShower();
+      
     } else if (objectType.equals("Cream")) {
 
       displayCream();
+      
     } else if (objectType.equals("Toothpaste")) {
 
       displayToothpaste();
+      
     } else if (objectType.equals("Water Compartment of an Iron")) {
 
       displayIron();
+      
     } else if (objectType.equals("Cupboard")) {
 
       displayCupboard();
+      
     } else if (objectType.equals("Egg Carton")) {
 
       displayEggs();
+      
     } else if (objectType.equals("Spice")) {
 
       displaySpice();
+      
     } else if (objectType.equals("Chair")) {
 
       displayChair();
+      
     } else if (objectType.equals("Table")) {
 
       displayTable();
+      
     } else if (objectType.equals("Bag")) {
 
       displayBag();
+      
     } else if (objectType.equals("Laptop Case")) {
 
       displayLaptopCase();
+      
     } else if (objectType.equals("Umbrella")) {
 
       displayUmbrella();
+      
     } else if (objectType.equals("Matcha Cup Lid")) {
 
       displayMatcha();
+      
     } else if (objectType.equals("Wardrobe")) {
 
       displayWardrobe();
+      
     } else if (objectType.equals("Coat Pocket")) {
 
       displayCoat();
+      
     } else if (objectType.equals("Washing Machine")) {
 
       displayWashingMachine();
@@ -112,6 +135,7 @@ class Interaction {
   }
 
   void displayDoor() {
+    
     if (location.equals("Bathroom") || location.equals("Hallway") || location.equals("Lift Area")) {
 
       // Door
@@ -127,6 +151,7 @@ class Interaction {
       // Silver handle
       fill(190);
       rect(objectX - 15, objectY - 3, 12, 5);
+      
     } else if (location.equals("Bedroom")) {
 
       // Door
@@ -148,6 +173,7 @@ class Interaction {
       textSize(8);
       textAlign(CENTER, CENTER);
       text("E", objectX, objectY - 20);
+      
     } else if (location.equals("Flat")) {
 
       // Door
@@ -169,11 +195,13 @@ class Interaction {
       textSize(5);
       textAlign(CENTER, CENTER);
       text("2304", objectX, objectY - 20);
+      
     } else if (location.equals("Kitchen")) {
 
       // Door
       fill(65);
       stroke(0);
+      strokeWeight(1);
       rect(objectX - 20, objectY - 35, 40, 70);
 
       // Glass pane
@@ -183,6 +211,7 @@ class Interaction {
       // Silver handle
       fill(190);
       rect(objectX - 15, objectY - 3, 12, 5);
+      
     } else if (location.equals("College Building Main Entrance") || location.equals("Drysdale Building") || location.equals("Library 6th Floor")) {
 
       // Glass door
@@ -205,6 +234,7 @@ class Interaction {
       }
       strokeWeight(3);
       ellipse(objectX - 10, objectY, 8, 32);
+      
     } else if (location.equals("Tait Building")) {
 
       // Door
@@ -216,6 +246,7 @@ class Interaction {
       // Silver rectangular handle
       fill(190);
       rect(objectX - 15, objectY - 8, 8, 18);
+      
     } else if (location.equals("Great Hall")) {
 
       // Dark wooden door
@@ -239,6 +270,7 @@ class Interaction {
       fill(0);
       stroke(0);
       ellipse(objectX - 15, objectY, 6, 20);
+      
     } else if (location.equals("C313")) {
 
       // Brown wooden door
@@ -250,9 +282,10 @@ class Interaction {
       // Gold handle
       fill(210, 170, 50);
       rect(objectX - 15, objectY - 3, 12, 5);
+      
     } else if (location.equals("ELG02")) {
 
-      // Main wooden door
+      // Wooden door
       fill(165, 120, 80);
       stroke(0);
       strokeWeight(1);
@@ -272,9 +305,10 @@ class Interaction {
       stroke(100);
       strokeWeight(1);
       ellipse(objectX - 12, objectY, 8, 32);
+      
     } else if (location.equals("DLG08")) {
 
-      // Main yellow metal door
+      // Yellow metal door
       fill(205, 175, 65);
       stroke(0);
       strokeWeight(1);
@@ -285,9 +319,10 @@ class Interaction {
       stroke(0);
       strokeWeight(1);
       ellipse(objectX - 12, objectY, 8, 32);
+      
     } else if (location.equals("Library")) {
 
-      // Main wooden door
+      // Wooden door
       fill(165, 120, 80);
       stroke(0);
       strokeWeight(1);
@@ -313,6 +348,8 @@ class Interaction {
       textSize(10);
       textAlign(CENTER, CENTER);
       text("Library", objectX - 3, objectY - 20);
+      
+      // Default door
     } else {
 
       fill(65);
@@ -420,7 +457,7 @@ class Interaction {
     fill(190);
     rect(objectX - 10, objectY - 18, 20, 12);
 
-    // Strip
+    // Fabric strip
     stroke(0);
     strokeWeight(1);
     line(objectX + 15, objectY - 27, objectX + 15, objectY + 27);
@@ -436,7 +473,7 @@ class Interaction {
 
   void displayFridge() {
 
-    // Main fridge
+    // Fridge
     fill(210);
     stroke(0);
     strokeWeight(1);
@@ -455,7 +492,7 @@ class Interaction {
 
   void displayMicrowave() {
 
-    // Main microwave body
+    // Microwave body
     fill(190);
     stroke(0);
     strokeWeight(1);
@@ -483,6 +520,7 @@ class Interaction {
   }
 
   void displaySauce() {
+    
     // Bottle body
     fill(155, 58, 58);
     stroke(0);
@@ -503,7 +541,7 @@ class Interaction {
     fill(144, 16, 16);
     ellipse(objectX, objectY, 17, 14);
 
-    // Tomato leaves
+    // Tomato leaf
     fill(70, 120, 65);
     triangle(objectX - 5, objectY - 7, objectX + 5, objectY - 7, objectX, objectY - 12);
   }
@@ -545,13 +583,13 @@ class Interaction {
 
   void displayCream() {
 
-    // Main cream container
+    // Container
     fill(245);
     stroke(0);
     strokeWeight(1);
     rect(objectX - 17, objectY - 15, 34, 35, 7);
 
-    // Pink lid
+    // Lid
     fill(190, 135, 150);
     rect(objectX - 17, objectY - 20, 34, 12, 6);
 
@@ -572,7 +610,7 @@ class Interaction {
 
   void displayToothpaste() {
 
-    // Main toothpaste tube
+    // Tube
     fill(245);
     stroke(0);
     strokeWeight(1);
@@ -599,7 +637,7 @@ class Interaction {
 
   void displayIron() {
 
-    // Main iron body
+    // Iron body
     fill(210);
     stroke(0);
     strokeWeight(1);
@@ -625,7 +663,7 @@ class Interaction {
 
   void displayCupboard() {
 
-    // Main cabinet
+    // Cupboard
     fill(30, 45, 85);
     stroke(0);
     strokeWeight(1);
@@ -664,13 +702,14 @@ class Interaction {
     ellipse(objectX, objectY - 2, 12, 17);
     ellipse(objectX + 15, objectY - 2, 12, 17);
 
-    // Front edge of carton
+    // Front edge of carton for perspective
     fill(215, 195, 160);
     rect(objectX - 25, objectY + 8, 50, 7, 2);
   }
 
   void displaySpice() {
-    // Main jar
+    
+    // Jar
     fill(235);
     stroke(0);
     strokeWeight(1);
@@ -749,14 +788,15 @@ class Interaction {
   }
 
   void displayBag() {
-    // Shoulder straps (drawn behind the bag)
+    
+    // Shoulder straps behind bag
     noFill();
     stroke(15);
     strokeWeight(4);
     arc(objectX - 20, objectY + 5, 17, 43, HALF_PI, PI + HALF_PI);
     arc(objectX + 20, objectY + 5, 17, 43, -HALF_PI, HALF_PI);
 
-    // Main backpack
+    // Backpack body
     fill(35);
     stroke(0);
     strokeWeight(1);
@@ -783,7 +823,7 @@ class Interaction {
 
   void displayLaptopCase() {
 
-    // Main laptop sleeve
+    // Laptop sleeve
     fill(35);
     stroke(0);
     strokeWeight(1);
@@ -829,7 +869,7 @@ class Interaction {
 
   void displayMatcha() {
 
-    // Main transparent lid
+    // Transparent lid
     fill(195, 198, 198);
     stroke(110);
     strokeWeight(1);
@@ -846,6 +886,7 @@ class Interaction {
   }
 
   void displayWardrobe() {
+    
     // Left wardrobe door
     fill(225);
     stroke(0);
@@ -865,7 +906,7 @@ class Interaction {
 
   void displayCoat() {
 
-    // Main pocket
+    // Pocket
     fill(35);
     stroke(0);
     strokeWeight(1);
@@ -891,7 +932,7 @@ class Interaction {
 
   void displayWashingMachine() {
 
-    // Main washing machine body
+    // Washing machine body
     fill(205);
     stroke(0);
     strokeWeight(1);

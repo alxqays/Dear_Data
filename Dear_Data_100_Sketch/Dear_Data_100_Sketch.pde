@@ -1,4 +1,4 @@
-//Variable, of type table, named 'data' that holds the contents of the csv file
+// Variable, of type table, named 'data' that holds the contents of the csv file
 Table data;
 
 ArrayList<Interaction> interactions = new ArrayList<Interaction>();
@@ -7,7 +7,7 @@ ArrayList<Interaction> dailyInteractions = new ArrayList<Interaction>();
 
 String selectedDate = "";
 
-// Setting some flags
+// Flags
 Interaction selectedInteraction = null;
 
 boolean showInfoPanel = false;
@@ -22,7 +22,7 @@ void setup() {
     TableRow row = data.getRow(i);
 
     String date = row.getString("Date");
-    //If this date is NOT already in the ArrayList, add it.
+    // If this date is NOT already in the ArrayList, add it.
     if (!dates.contains(date)) {
       dates.add(date);
     }
@@ -36,7 +36,7 @@ void setup() {
     interactions.add(interaction);
   }
 
-  //Testing
+  // Testing
   println(data.getRowCount());
   println(interactions.size());
   println(dates.size());
@@ -44,7 +44,7 @@ void setup() {
 }
 
 void draw() {
-  background(255);
+  background(#DCE3D5);
 
   float angle = 0;
   float angleGap = TWO_PI / dates.size();
@@ -58,16 +58,16 @@ void draw() {
     // Check whether this is the selected date
     if (dates.get(i).equals(selectedDate)) {
 
-      stroke(0);
+      stroke(#B8B3A8);
       strokeWeight(4);
 
-      float selectedX = width/2 + 400 * sin(angle);
-      float selectedY = height/2 - 400 * cos(angle);
+      float selectedX = width/2 + 250 * sin(angle);
+      float selectedY = height/2 - 250 * cos(angle);
 
       line(width/2, height/2, selectedX, selectedY);
     } else {
 
-      stroke(180);
+      stroke(#B97961);
       strokeWeight(1);
 
       line(width/2, height/2, x, y);
@@ -97,9 +97,9 @@ void draw() {
     angle = angle + angleGap;
   }
 
-  // Centre of the branches
-  stroke(0);
-  fill(255);
+  // Centre circle of the branches
+  stroke(#B8B3A8);
+  fill(#B97961);
 
   if (!selectedDate.equals("")) {
     strokeWeight(4);
@@ -119,11 +119,10 @@ void draw() {
     }
 
     // Find the centre of the object layout
-    float scatterX = width/2 + 300 * sin(selectedAngle);
-    float scatterY = height/2 + 50 - 300 * cos(selectedAngle);
+    float layoutX = width/2 + 300 * sin(selectedAngle);
 
     // Work out which side of the screen the page is on
-    boolean pageOnLeft = scatterX < width/2;
+    boolean pageOnLeft = layoutX < width/2;
 
     // Find the centre of the page
     float pageX;
@@ -138,7 +137,7 @@ void draw() {
     rectMode(CORNER);
     stroke(180);
     strokeWeight(1);
-    fill(255, 225);
+    fill(#F3EDE2, 225);
 
     if (pageOnLeft) {
       rect(30, 50, width/2 - 60, height - 100);
@@ -159,8 +158,60 @@ void draw() {
     for (int i = 0; i < dailyInteractions.size(); i++) {
 
       Interaction interaction = dailyInteractions.get(i);
+      
+      // Highlight the selceted object
+      if (interaction == selectedInteraction){
+        
+        noFill();
+        stroke(#B97961);
+        strokeWeight(3);
+        
+        ellipse(interaction.objectX, interaction.objectY, 85, 85);
+      }
 
       interaction.display();
+    }
+
+    // Display the information panel
+    if (showInfoPanel && selectedInteraction != null) {
+
+      // Draw the panel on the opposite side of the page
+      rectMode(CORNER);
+      stroke(180);
+      strokeWeight(1);
+      fill(#F3EDE2, 225);
+
+      if (pageOnLeft) {
+        rect(width/2 + 30, 50, width/2 - 60, height - 100);
+      } else {
+        rect(30, 50, width/2 - 60, height - 100);
+      }
+
+      // Display interaction information
+      fill(0);
+      textAlign(LEFT);
+      textSize(20);
+
+      float infoX;
+
+      if (pageOnLeft) {
+        infoX = width/2 + 60;
+      } else {
+        infoX = 60;
+      }
+
+      text("Interaction Details", infoX, 100);
+
+      textSize(15);
+      text("Date: " + selectedInteraction.date, infoX, 150);
+      text("Object: " + selectedInteraction.objectType, infoX, 185);
+      text("Time opened: " + selectedInteraction.timeOpened, infoX, 220);
+      text("Time closed: " + selectedInteraction.timeClosed, infoX, 255);
+      text("Duration: " + selectedInteraction.duration + " minutes", infoX, 290);
+      text("Location: " + selectedInteraction.location, infoX, 325);
+
+      text("Reason:", infoX, 370);
+      text(selectedInteraction.reason, infoX, 395);
     }
   }
 }
@@ -168,7 +219,30 @@ void draw() {
 void mousePressed() {
 
   if (!selectedDate.equals("")) {
+
+    // Check whether an object has been clicked
+    for (int i = 0; i < dailyInteractions.size(); i++) {
+
+      Interaction interaction = dailyInteractions.get(i);
+
+      // Check whether the mouse is within the object's area
+      if (mouseX > interaction.objectX - 45 &&
+        mouseX < interaction.objectX + 45 &&
+        mouseY > interaction.objectY - 45 &&
+        mouseY < interaction.objectY + 45) {
+
+        selectedInteraction = interaction;
+        showInfoPanel = true;
+
+        return;
+      }
+    }
+
+    // If no object was clicked, close the selected date
     selectedDate = "";
+    showInfoPanel = false;
+    selectedInteraction = null;
+
     return;
   }
 
@@ -179,7 +253,7 @@ void mousePressed() {
     float x = width/2 + 200 * sin(angle);
     float y = height/2 - 200 * cos(angle);
 
-    if (dist(mouseX, mouseY, x, y) < 35) {
+    if (dist(mouseX, mouseY, x, y) < 75) {
 
       selectedDate = dates.get(i);
       dailyInteractions.clear();
@@ -193,32 +267,31 @@ void mousePressed() {
       }
 
       // Work out which side of the screen the page is on
-      float scatterX = width/2 + 300 * sin(angle);
-      boolean pageOnLeft = scatterX < width/2;
+      float layoutX = width/2 + 300 * sin(angle);
+      boolean pageOnLeft = layoutX < width/2;
 
       // Calculate the starting position of the grid
       float startX;
-      
+
       if (pageOnLeft) {
         startX = 30 + 45;
       } else {
         startX = width/2 + 30 + 45;
       }
-      
+
       float startY = 190;
-      
-      // Work out how many columns and rows are needed
+
+      // Number of columns needed
       int columns = 6;
-      int rows = (dailyInteractions.size() + columns - 1) / columns;
-      
+
       // Give every object its own grid position
       for (int j = 0; j < dailyInteractions.size(); j++) {
-      
+
         Interaction interaction = dailyInteractions.get(j);
-      
+
         int column = j % columns;
         int row = j / columns;
-      
+
         interaction.objectX = startX + column * 90;
         interaction.objectY = startY + row * 100;
       }
