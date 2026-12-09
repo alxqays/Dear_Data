@@ -7,6 +7,11 @@ ArrayList<Interaction> dailyInteractions = new ArrayList<Interaction>();
 
 String selectedDate = "";
 
+// Setting some flags
+Interaction selectedInteraction = null;
+
+boolean showInfoPanel = false;
+
 void setup() {
 
   fullScreen();
@@ -69,7 +74,7 @@ void draw() {
     }
 
     if (!dates.get(i).equals(selectedDate)) {
-      
+
       // Date labels
       fill(0);
       textSize(15);
@@ -95,7 +100,7 @@ void draw() {
   // Centre of the branches
   stroke(0);
   fill(255);
-  
+
   if (!selectedDate.equals("")) {
     strokeWeight(4);
   } else {
@@ -108,36 +113,47 @@ void draw() {
 
     // Find the angle of the selected branch
     float selectedAngle = 0;
-   
+
     for (int i = 0; i < dates.indexOf(selectedDate); i++) {
       selectedAngle = selectedAngle + angleGap;
     }
 
-    // Find the centre of the object scatter
+    // Find the centre of the object layout
     float scatterX = width/2 + 300 * sin(selectedAngle);
     float scatterY = height/2 + 50 - 300 * cos(selectedAngle);
 
-    if (scatterX < 260) {
-      scatterX = 260;
-    } else if (scatterX > width - 260) {
-      scatterX = width - 260;
+    // Work out which side of the screen the page is on
+    boolean pageOnLeft = scatterX < width/2;
+
+    // Find the centre of the page
+    float pageX;
+
+    if (pageOnLeft) {
+      pageX = width/4;
+    } else {
+      pageX = width * 3/4;
     }
 
-    if (scatterY < 260) {
-      scatterY = 260;
-    } else if (scatterY > height - 260) {
-      scatterY = height - 260;
+    // Draw the page background
+    rectMode(CORNER);
+    stroke(180);
+    strokeWeight(1);
+    fill(255, 225);
+
+    if (pageOnLeft) {
+      rect(30, 50, width/2 - 60, height - 100);
+    } else {
+      rect(width/2 + 30, 50, width/2 - 60, height - 100);
     }
 
-    // Position date outside the object scatter
+    // Display the date and number of interactions
     fill(0);
-    textSize(25);
     textAlign(CENTER);
+    textSize(25);
+    text(selectedDate, pageX, 105);
 
-    float dateX = scatterX + 230 * sin(selectedAngle);
-    float dateY = scatterY - 230 * cos(selectedAngle);
-
-    text(selectedDate, dateX, dateY);
+    textSize(14);
+    text(dailyInteractions.size() + " interactions", pageX, 130);
 
     // Display the day's interactions
     for (int i = 0; i < dailyInteractions.size(); i++) {
@@ -176,30 +192,35 @@ void mousePressed() {
         }
       }
 
+      // Work out which side of the screen the page is on
+      float scatterX = width/2 + 300 * sin(angle);
+      boolean pageOnLeft = scatterX < width/2;
+
+      // Calculate the starting position of the grid
+      float startX;
+      
+      if (pageOnLeft) {
+        startX = 30 + 45;
+      } else {
+        startX = width/2 + 30 + 45;
+      }
+      
+      float startY = 190;
+      
+      // Work out how many columns and rows are needed
+      int columns = 6;
+      int rows = (dailyInteractions.size() + columns - 1) / columns;
+      
+      // Give every object its own grid position
       for (int j = 0; j < dailyInteractions.size(); j++) {
-
+      
         Interaction interaction = dailyInteractions.get(j);
-
-        float scatterX = width/2 + 300 * sin(angle);
-        float scatterY = height/2 + 50 - 300 * cos(angle);
-
-        if (scatterX < 260) {
-          scatterX = 260;
-        } else if (scatterX > width - 260) {
-          scatterX = width - 260;
-        }
-
-        if (scatterY < 260) {
-          scatterY = 260;
-        } else if (scatterY > height - 260) {
-          scatterY = height - 260;
-        }
-
-        float objectAngle = random(TWO_PI);
-        float distance = random(40, 200);
-
-        interaction.objectX = scatterX + distance * cos(objectAngle);
-        interaction.objectY = scatterY + distance * sin(objectAngle);
+      
+        int column = j % columns;
+        int row = j / columns;
+      
+        interaction.objectX = startX + column * 90;
+        interaction.objectY = startY + row * 100;
       }
 
       // Testing
