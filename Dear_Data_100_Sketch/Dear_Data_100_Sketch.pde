@@ -75,7 +75,7 @@ void draw() {
 
     if (!dates.get(i).equals(selectedDate)) {
 
-      // Date labels
+      // Date labels, aligned at the end of each branch with the help of AI tools.
       fill(0);
       textSize(15);
       strokeWeight(1);
